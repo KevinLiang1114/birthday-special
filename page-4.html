@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>涵情脉脉 · 暹罗离谱音乐会</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./playlist.js" defer></script>
+</head>
+<body class="playlist-page playlist-page--blue">
+  <main class="playlist" aria-labelledby="playlist-title">
+    <header class="playlist__header">
+      <img class="album__cover album__cover--heart playlist__cover" src="./assets/albums/album-02.jpg"
+        width="1440" height="1994" alt="小动物从心形洞口往里看">
+      <h1 id="playlist-title">涵情脉脉</h1>
+    </header>
+
+    <section class="playlist__songs" aria-labelledby="playlist-songs-title">
+      <div class="playlist__toolbar">
+        <h2 id="playlist-songs-title">歌曲 <span>6</span></h2>
+      </div>
+
+      <table class="playlist__tracks">
+        <colgroup>
+          <col class="playlist__track-column">
+          <col class="playlist__album-column">
+          <col>
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">歌名 / 歌手</th>
+            <th scope="col">专辑</th>
+            <th scope="col">时长</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《大小孩》"
+                aria-pressed="false" data-audio="./assets/audio/大小孩-张韶涵.m4a" data-letter="letter-big-kid">
+                <img src="./assets/tracks/大小孩.png" alt="">
+              </button>
+              <div><p class="playlist__song">大小孩</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>04:54</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《有形的翅膀》"
+                aria-pressed="false" data-audio="./assets/audio/有形的翅膀-张韶涵.m4a" data-letter="letter-wings">
+                <img src="./assets/tracks/有形的翅膀.png" alt="">
+              </button>
+              <div><p class="playlist__song">有形的翅膀</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>03:36</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《呐喊》"
+                aria-pressed="false" data-audio="./assets/audio/呐喊-张韶涵.m4a" data-letter="letter-cry">
+                <img src="./assets/tracks/呐喊.png" alt="">
+              </button>
+              <div><p class="playlist__song">呐喊</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>04:11</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《遗失的美好》"
+                aria-pressed="false" data-audio="./assets/audio/遗失的美好-张韶涵.m4a" data-letter="letter-lost-beauty">
+                <img src="./assets/tracks/遗失的美好.png" alt="">
+              </button>
+              <div><p class="playlist__song">遗失的美好</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>04:15</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《淋雨一直走》"
+                aria-pressed="false" data-audio="./assets/audio/淋雨一直走-张韶涵.m4a" data-letter="letter-walk-in-the-rain">
+                <img src="./assets/tracks/淋雨一直走.png" alt="">
+              </button>
+              <div><p class="playlist__song">淋雨一直走</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>03:18</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《不害怕》"
+                aria-pressed="false" data-audio="./assets/audio/不害怕-张韶涵.m4a" data-letter="letter-fearless">
+                <img src="./assets/tracks/不害怕.png" alt="">
+              </button>
+              <div><p class="playlist__song">不害怕</p><p class="playlist__artist">张韶涵</p></div>
+            </div></td>
+            <td class="playlist__album">涵情脉脉</td>
+            <td>03:51</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="playlist__playback-status" role="status"></p>
+    </section>
+  </main>
+  <iframe class="playlist-lyrics-frame" id="playlist-lyrics-page" src="./page-6.html"
+    data-lyrics-hash="#page-6" title="页面 6 · 歌词" hidden></iframe>
+  <footer class="playlist-player" aria-label="播放状态栏">
+    <div class="playlist-player__track">
+      <button class="playlist-player__lyrics-toggle" type="button" aria-label="打开歌词页"
+        aria-controls="playlist-lyrics-page" aria-expanded="false">
+        <img class="playlist-player__cover" src="./assets/tracks/大小孩.png" alt="">
+        <span class="playlist-player__lyrics-mark" aria-hidden="true"></span>
+      </button>
+      <div class="playlist-player__track-info">
+        <p class="playlist-player__song">大小孩</p>
+        <p class="playlist-player__artist">张韶涵</p>
+      </div>
+    </div>
+
+    <div class="playlist-player__transport">
+      <div class="playlist-player__buttons">
+        <button class="playlist-player__skip playlist-player__skip--previous" type="button"
+          aria-label="上一首" disabled><span aria-hidden="true"></span></button>
+        <button class="playlist-player__toggle" type="button" aria-label="播放">
+          <span aria-hidden="true"></span>
+        </button>
+        <button class="playlist-player__skip playlist-player__skip--next" type="button"
+          aria-label="下一首"><span aria-hidden="true"></span></button>
+      </div>
+      <div class="playlist-player__timeline">
+        <span class="playlist-player__elapsed">00:00</span>
+        <input class="playlist-player__seek" type="range" aria-label="播放进度"
+          min="0" max="1" step="any" value="0" disabled>
+        <span class="playlist-player__duration">04:54</span>
+      </div>
+    </div>
+
+    <div class="playlist-player__utilities">
+      <button class="playlist-player__letter" type="button" aria-label="打开信件"
+        aria-haspopup="dialog" aria-controls="playlist-letter" title="打开信件">
+        <span aria-hidden="true"></span>
+      </button>
+      <label class="playlist-player__volume">
+        <span>音量</span>
+        <input type="range" min="0" max="1" step="0.01" value="1">
+      </label>
+    </div>
+  </footer>
+  <dialog class="playlist-letter" id="playlist-letter" aria-labelledby="playlist-letter-title">
+    <header class="playlist-letter__bar">
+      <h2 id="playlist-letter-title">信件</h2>
+      <form method="dialog">
+        <button type="submit" autofocus>关闭</button>
+      </form>
+    </header>
+    <div class="playlist-letter__body" tabindex="0" role="region" aria-label="信件正文">
+      <p class="playlist-letter__empty">信件内容待补充。</p>
+      <article id="letter-big-kid" hidden>
+        <h3>07 大小孩</h3>
+        <p class="playlist-letter__credits">原唱：张韶涵｜作词：金灿灿｜作曲：钱雷</p>
+        <p>从孩童稚嫩的伤口到成年人沉默的眼泪，金灿灿以极具张力的笔触，描摹成长途中不为人知的疼痛。钱雷将细腻的吉他、悠远的藏族吟唱与富有冲击力的鼓声融于一曲，张韶涵极具穿透力的嗓音穿越生命的旷野，唱出成年人心底那个小孩的独白。</p>
+        <p class="playlist-letter__quote">「我有点疼。」一句近乎孩童般的坦诚，在恢宏的旋律中显得尤为动人。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于成长与生命韧性的思考。</p>
+        <p>成长是一场漫长而难以预知的蜕变。人们逐渐拥有承担世事的能力，也渐渐习惯将疼痛藏于心底。年岁的增长赋予了生命更加坚韧的外壳，却未曾改变人对于温情的依恋，也未曾使悲伤与委屈变得理所应当。</p>
+        <p>人生中的许多选择亦伴随着得失。纵使前路有着无比绚烂的风景，回望来时的道路，仍难免为曾经失去的事物感到惋惜。那些遗憾与眼泪，同样是生命珍贵的组成部分。它们承载着一个人曾经的赤诚、挣扎与不舍，也见证着生命一次次冲破桎梏的力量。</p>
+        <p>坚韧与脆弱原来可以如此深刻地共存。生命有向上生长的野心，也有蜷缩起来安放悲喜的本能。长大以后依然能够坦诚地感受疼痛，依然拥有毫无保留地欢欣与悲伤的自由，何尝不是一种难得的生命状态？</p>
+        <p>人生的旷野辽阔无际，前路尚有许多未知的风景。在穿越茫茫人海的途中，也终于得以回望那个一路跌跌撞撞走来的自己。</p>
+        <p class="playlist-letter__closing">历经风雪而仍有赤子之心，满身伤痕而仍有凌空之志。</p>
+      </article>
+      <article id="letter-wings" hidden>
+        <h3>09 有形的翅膀</h3>
+        <p class="playlist-letter__credits">原唱：张韶涵｜作词、作曲：吴青峰</p>
+        <p>时隔六年，从《隐形的翅膀》到《有形的翅膀》，吴青峰将张韶涵一路走来的生命历程化作温暖而坚定的旋律。由低回的独白渐次走向嘹亮的歌唱，清澈而富有穿透力的声线中，有历经世事后的坦然，亦有感知人间温情后的动容。曾经独自飞翔的身影，而今也拥有了与之并肩的力量。</p>
+        <p class="playlist-letter__quote">「我们是彼此有形的翅膀。」借由这首歌曲，梁宇发与好友刘鹏博分享关于情感与生命力量的感悟。</p>
+        <p>人与人之间的情感联结，有着一种颇为奇妙的力量。另一个人未必能够改变生命的际遇，却能够改变人在经历这些际遇时的感受。原本难以言说的委屈有了可以安放的地方，原本独自承受的悲欢也有了可以与之共鸣的心灵。人生依旧有风雨，而穿越风雨的心境却已然不同。</p>
+        <p>生命阅历的珍贵，亦在于它能够使人拥有更加丰盈的共情能力。因曾经感受过孤独，便更能体察孤独中的人；因深知伤痛的滋味，也愈发懂得温柔的分量。那些曾经令人黯然的经历，竟也能够在人与人的相知中孕育出爱与悲悯。</p>
+        <p>而爱本身亦有着生生不息的力量。人们从彼此身上汲取勇气，又以这份勇气温暖彼此。在人生不同的阶段，人既可以成为被托举的生命，也可以成为托举另一个生命的力量。</p>
+        <p>世间何其辽阔，人与人得以相逢，又得以在彼此的人生中留下温暖的印记，本就是一件无比美好的事情。</p>
+        <p class="playlist-letter__closing">各自拥有飞翔的自由，亦成为彼此翱翔的力量。</p>
+      </article>
+      <article id="letter-cry" hidden>
+        <h3>11 呐喊</h3>
+        <p class="playlist-letter__credits">原唱：张韶涵｜作词、作曲：深白色</p>
+        <p>荒原无际，日月轮转。深白色以恢宏的时空意象映照爱情的变迁，将昔日的缱绻与今日的悲凉融于一曲。极富民族音乐色彩的旋律，伴随着张韶涵高亢嘹亮的歌声，将物是人非的怅恨倾泻于苍茫天地之间，赋予爱情以撼人心魄的悲剧美感。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享对于爱情与人心变迁的感悟。</p>
+        <p>情至深处，人们曾以日月为证，将彼此视作此生唯一的归宿。彼时的深情是如此炽烈而笃定，仿佛世间再漫长的光阴，也不过是两个人可以共同度过的朝暮。誓言中的永恒，曾是两颗心共同相信的远方。</p>
+        <p>然而人心的变迁竟是如此令人猝不及防。山河依旧，日月如故，曾经无比熟悉的人却有了陌生的眼神。那些曾令人为之动容的温情与承诺，犹在记忆深处熠熠生辉，而赋予这一切意义的人，却已不再怀有当初的情意。</p>
+        <p>爱情中最为悲凉的际遇，莫过于一个人仍深深眷恋着两个人的往昔。昔日的深情有多么真切，今日的变化便有多么令人恍惚。回忆与现实交错，爱意与悲恸交织，满腔无处安放的情愫，终于化作苍茫荒原之上的一声呐喊。</p>
+        <p>天地何其辽阔，竟只余一人的回声。</p>
+        <p class="playlist-letter__closing">长风掠过水面，往昔的容颜依稀可见。只是那双曾经盛满爱意的眼眸，再也寻不见旧日的深情。</p>
+      </article>
+      <article id="letter-lost-beauty" hidden>
+        <h3>12 遗失的美好</h3>
+        <p class="playlist-letter__credits">原唱：张韶涵｜作词：姚若龙｜作曲：阿沁</p>
+        <p>海天相接，蝶影翩跹。姚若龙以浪漫而细腻的笔触，将绵延不绝的思念谱写成一场关于爱的追寻。阿沁婉转悠扬的旋律与张韶涵清澈而略带青涩的声线相得益彰，歌声中有遗失的怅惘，亦有对爱情近乎天真的笃信。命运几经辗转，那份情愫却始终不曾褪色。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于情有独钟与爱的执着的感悟。</p>
+        <p>人生中有些美好，恰似命运偶然馈赠的礼物。人与人于茫茫人海中相逢，彼此的存在竟能赋予生命前所未有的色彩。世间纵有万千风情，却总有一份独特的温柔，为心灵所深深眷恋。</p>
+        <p>然而人生亦是一场不断拥有与遗失的旅程。有些珍贵的情感，在尚未尽情领略其美好之时，便已因命运的辗转而远去。昔日的温情依然鲜活，心中的眷恋亦未曾消减，只是那份曾经触手可及的幸福，而今却需要穿越漫长的思念才能抵达。</p>
+        <p>寻找遗失的美好，是一件既令人心酸又无比浪漫的事情。人们明知世间有无数新的风景，却仍对记忆深处的那一抹色彩情有独钟。曾经的微笑足以抚慰此后的泪水，曾经拥有的温情亦足以支撑一颗心漫长的等待。</p>
+        <p>爱情最为纯粹的模样，或许便是历经世事无常之后，依然相信一份真心的独特与珍贵，依然相信两颗彼此眷恋的心终有重逢之日。</p>
+        <p class="playlist-letter__closing">如海风不息，如思念绵长。纵然光阴流转，那份美好始终是心之所系、情之所钟。</p>
+      </article>
+      <article id="letter-walk-in-the-rain" hidden>
+        <h3>淋雨一直走</h3>
+        <p class="playlist-letter__credits">原唱：张韶涵｜中文填词：姚若龙｜作曲：Hermanni Kovalainen、Ilanguaq Lumholt、Henrik Tala</p>
+        <p>雷声轰鸣，大雨倾盆。姚若龙以极富冲击力的意象描摹成长途中的坎坷与纷扰，又以鲜明而烂漫的笔触赋予生命不羁的色彩。张韶涵清亮嘹亢的歌声伴随着明快有力的节奏，唱出几分倔强、几分洒脱，更唱出一份不曾为世事所磨灭的生命激情。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于生命意志与人生自由的感悟。</p>
+        <p>人生的迷人之处，或许正在于它从未有过既定的剧本。命运的转折无从预知，世人的评判亦各不相同，而人在纷繁世事之中，依然拥有决定自己人生方向的自由。独立人格的美感，便在于不因外界的褒贬而轻易改变生命原有的色彩。</p>
+        <p class="playlist-letter__quote">「耳朵用来听自己的心灵。」人对于理想生活的向往，本就是生命意志最为真切的流露。世间纵有万千种关于成功与幸福的定义，也难以取代一个人对于自身人生的独特想象。</p>
+        <p>淋雨一直走，亦是一种颇为浪漫的人生姿态。纵然眼前风雨交加，远方仍有令人心驰神往的光景。人生的精彩不全在于抵达了怎样的终点，也在于穿越风雨之时，依然能够感受到内心蓬勃的生命力。</p>
+        <p>命运有起落，人生有悲欢，而未知本身亦蕴藏着无穷的可能。尚未展开的岁月里，或许有意料之外的坎坷，亦有远超想象的绚烂。</p>
+        <p class="playlist-letter__closing">天地广阔，风雨尽兴。生命自有其棱角，亦自有其光芒。</p>
+      </article>
+      <article id="letter-fearless" hidden>
+        <h3>10 不害怕</h3>
+        <p class="playlist-letter__credits">演唱：张韶涵｜作词：徐世珍｜作曲：Zac Maloy、Tommy Henriksen、Sofi Bonde</p>
+        <p>以长夜衬星光，以山海喻远方。徐世珍将人生的挣扎与梦想融于辽阔的天地意象之中，张韶涵清亮而极具爆发力的歌声，随着昂扬的旋律层层递进，唱出生命对于理想的炽热渴望。纵有眼泪与彷徨，歌声中始终洋溢着一种近乎烂漫的生命激情。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于人生理想与生命意志的感悟。</p>
+        <p>人对于未来的想象，本身便具有一种动人的力量。尚未抵达的远方，尚未实现的理想，以及尚未成为的自己，共同构成了生命对于明日的期待。人生因有所向往而变得辽阔，也因有所追寻而拥有了格外炽热的温度。</p>
+        <p>勇气亦常常诞生于这种深切的渴望之中。世间有太多难以预料的际遇，忠于本心或许会遭遇伤痛，奔赴理想也难免有迷失方向的时刻。然而，当内心对于某种生活怀有足够真切的眷恋，那些曾经令人望而却步的艰险，似乎也渐渐失去了令人畏惧的力量。</p>
+        <p>漫漫长夜之中，能够寻得属于自己的那道星光，又何尝不是一种幸福？那是纷繁世事之中依然清晰的生命意志，也是历经挫折之后仍未黯淡的赤诚。</p>
+        <p>追寻理想的过程本身亦有着无比绚烂的美感。人在奔赴远方的途中尽情感受生命的悲喜，在广阔的未知中领略自身无限的可能。尚未抵达的明天令人神往，而此刻正在路上的自己，也有着令人动容的光芒。</p>
+        <p class="playlist-letter__closing">天地苍茫而人生辽阔，心有所往，便无惧山海。</p>
+      </article>
+    </div>
+  </dialog>
+</body>
+</html>

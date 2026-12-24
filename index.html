@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>生日特辑</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="story">
+    <section class="stage" aria-label="开场">
+      <div class="dialogue">
+        <h1 class="question" tabindex="-1">
+          <span class="question__who">你是谁？</span>
+          <span class="question__why" aria-hidden="true">你为什么来到这里？</span>
+        </h1>
+        <div class="response">
+          <p class="response__question">你为什么来到这里？</p>
+          <button class="answer" type="button" disabled aria-hidden="true">
+            <span class="answer__choice">我是刘鹏博。</span>
+            <span class="answer__birthday" aria-hidden="true">祝我生日快乐！</span>
+          </button>
+        </div>
+      </div>
+      <div class="prompt">
+        <button class="prompt__scroll" type="button">
+          <span class="arrow" aria-hidden="true"></span>
+          <span>向下滑动</span>
+        </button>
+        <p class="prompt__choose" aria-hidden="true">点击方框</p>
+      </div>
+      <div class="doorway" inert>
+        <img class="doorway__image" src="./assets/doorway.jpg" width="1440" height="2260"
+          alt="胡萝卜和粉色兔子牵着手，走向楼梯尽头一扇敞开、透出暖光的门。" tabindex="-1">
+        <p class="speech speech--left">终于等到你</p>
+        <p class="speech speech--right">点击光圈，<br>我们快走吧</p>
+        <a class="doorway__next" href="./page-2.html" aria-label="进入第 2 页"></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

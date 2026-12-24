@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>刘月十 · 暹罗离谱音乐会</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./playlist.js" defer></script>
+</head>
+<body class="playlist-page">
+  <main class="playlist" aria-labelledby="playlist-title">
+    <header class="playlist__header">
+      <img class="album__cover playlist__cover" src="./assets/albums/album-01.jpg"
+        width="1440" height="1430" alt="小动物围坐在一起吃西瓜">
+      <h1 id="playlist-title">刘月十</h1>
+    </header>
+
+    <section class="playlist__songs" aria-labelledby="playlist-songs-title">
+      <div class="playlist__toolbar">
+        <h2 id="playlist-songs-title">歌曲 <span>6</span></h2>
+      </div>
+
+      <table class="playlist__tracks">
+        <colgroup>
+          <col class="playlist__track-column">
+          <col class="playlist__album-column">
+          <col>
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">歌名 / 歌手</th>
+            <th scope="col">专辑</th>
+            <th scope="col">时长</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《花开忘忧》"
+                aria-pressed="false" data-audio="./assets/audio/花开忘忧-周深.m4a" data-letter="letter-bloom">
+                <img src="./assets/tracks/花开忘忧.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">花开忘忧</p><p class="playlist__artist">周深</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>04:13</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《夏天的梦是什么颜色的呢》"
+                aria-pressed="false" data-audio="./assets/audio/夏天的梦是什么颜色的呢-上海彩虹合唱团.m4a" data-letter="letter-summer-dream">
+                <img src="./assets/tracks/夏天的梦是什么颜色的呢.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">夏天的梦是什么颜色的呢</p><p class="playlist__artist">上海彩虹合唱团</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>04:02</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《一个像夏天一个像秋天》"
+                aria-pressed="false" data-audio="./assets/audio/一个像夏天一个像秋天-范玮琪.m4a" data-letter="letter-summer-and-autumn">
+                <img src="./assets/tracks/一个像夏天一个像秋天.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">一个像夏天一个像秋天</p><p class="playlist__artist">范玮琪</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>04:08</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《我》"
+                aria-pressed="false" data-audio="./assets/audio/我-蔡依林.m4a" data-letter="letter-self">
+                <img src="./assets/tracks/我.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">我</p><p class="playlist__artist">蔡依林</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>04:36</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《彩虹的微笑》"
+                aria-pressed="false" data-audio="./assets/audio/彩虹的微笑-王心凌.m4a" data-letter="letter-rainbow">
+                <img src="./assets/tracks/彩虹的微笑.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">彩虹的微笑</p><p class="playlist__artist">王心凌</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>02:57</td>
+          </tr>
+          <tr>
+            <td><div class="playlist__track">
+              <button class="playlist__artwork" type="button" aria-label="播放或暂停《情歌》"
+                aria-pressed="false" data-audio="./assets/audio/情歌-梁静茹.m4a" data-letter="letter-love-song">
+                <img src="./assets/tracks/情歌.jpg" alt="">
+              </button>
+              <div><p class="playlist__song">情歌</p><p class="playlist__artist">梁静茹</p></div>
+            </div></td>
+            <td class="playlist__album">刘月十</td>
+            <td>04:20</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="playlist__playback-status" role="status"></p>
+    </section>
+  </main>
+  <iframe class="playlist-lyrics-frame" id="playlist-lyrics-page" src="./page-5.html"
+    data-lyrics-hash="#page-5" title="页面 5 · 歌词" hidden></iframe>
+  <footer class="playlist-player" aria-label="播放状态栏">
+    <div class="playlist-player__track">
+      <button class="playlist-player__lyrics-toggle" type="button" aria-label="打开歌词页"
+        aria-controls="playlist-lyrics-page" aria-expanded="false">
+        <img class="playlist-player__cover" src="./assets/tracks/花开忘忧.jpg" alt="">
+        <span class="playlist-player__lyrics-mark" aria-hidden="true"></span>
+      </button>
+      <div class="playlist-player__track-info">
+        <p class="playlist-player__song">花开忘忧</p>
+        <p class="playlist-player__artist">周深</p>
+      </div>
+    </div>
+
+    <div class="playlist-player__transport">
+      <div class="playlist-player__buttons">
+        <button class="playlist-player__skip playlist-player__skip--previous" type="button"
+          aria-label="上一首" disabled><span aria-hidden="true"></span></button>
+        <button class="playlist-player__toggle" type="button" aria-label="播放">
+          <span aria-hidden="true"></span>
+        </button>
+        <button class="playlist-player__skip playlist-player__skip--next" type="button"
+          aria-label="下一首"><span aria-hidden="true"></span></button>
+      </div>
+      <div class="playlist-player__timeline">
+        <span class="playlist-player__elapsed">00:00</span>
+        <input class="playlist-player__seek" type="range" aria-label="播放进度"
+          min="0" max="1" step="any" value="0" disabled>
+        <span class="playlist-player__duration">04:13</span>
+      </div>
+    </div>
+
+    <div class="playlist-player__utilities">
+      <button class="playlist-player__letter" type="button" aria-label="打开信件"
+        aria-haspopup="dialog" aria-controls="playlist-letter" title="打开信件">
+        <span aria-hidden="true"></span>
+      </button>
+      <label class="playlist-player__volume">
+        <span>音量</span>
+        <input type="range" min="0" max="1" step="0.01" value="1">
+      </label>
+    </div>
+  </footer>
+  <dialog class="playlist-letter" id="playlist-letter" aria-labelledby="playlist-letter-title">
+    <header class="playlist-letter__bar">
+      <h2 id="playlist-letter-title">信件</h2>
+      <form method="dialog">
+        <button type="submit" autofocus>关闭</button>
+      </form>
+    </header>
+    <div class="playlist-letter__body" tabindex="0" role="region" aria-label="信件正文">
+      <p class="playlist-letter__empty">信件内容待补充。</p>
+      <article id="letter-bloom" hidden>
+        <h3>01 花开忘忧</h3>
+        <p class="playlist-letter__credits">原唱：周深｜作词：唐恬｜作曲：钱雷</p>
+        <p>红墙青瓦、庭院秋叶、青梅酿酒，唐恬以富有生活气息的笔触，将漫长的人生凝缩于寻常的朝暮之间。钱雷以舒缓的旋律铺陈情绪，周深细腻而温润的声线穿梭于现实与梦境之间，娓娓道来一个关于岁月、相伴与离别的故事。</p>
+        <p class="playlist-letter__quote">「那永恒没骗我，离散也没有。」一句看似矛盾的歌词，道尽生命的有限与情感的绵长。歌曲借由时空交叠的浪漫想象，让现实中未能圆满的故事在梦境中得以延续，也为无处安放的思念寻得一方归处。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于时间与生命的思考。</p>
+        <p>年少时对于时间的感知，大抵来自对未来的期待。而随着阅历渐长，人们也开始从逐渐远去的事物中感知时间的存在。容颜的变化、故人的远去、记忆的褪色，皆是光阴流逝留下的痕迹。人生中的每一次相逢，都伴随着某种意义上的倒计时，只是身处其中的人们往往无从知晓。</p>
+        <p>分别亦是生命不可回避的命题。有人因人生际遇而渐行渐远，有人因生命走至终点而再无相见之日。死亡可以终结一个人的生命，却未必能够终结其存在于世间的意义。那些曾经给予他人的温情、参与过的人生、留下的记忆，仍会随着另一个人的生命而延续。</p>
+        <p>思念或许正是情感跨越时间的一种方式。纵然往事已不可复得，人们仍能在某个熟悉的旋律响起时，重温昔日的感动。</p>
+        <p>也正因韶华易逝，人生相伴才显得弥足珍贵。永恒未必意味着无尽的相守，亦可以是在有限的岁月里，曾经如此真切地参与过彼此的人生。</p>
+        <p class="playlist-letter__closing">花开有时，相逢有期，而思念无涯。</p>
+      </article>
+      <article id="letter-summer-dream" hidden>
+        <h3>06 夏天的梦是什么颜色的呢</h3>
+        <p class="playlist-letter__credits">原唱：上海彩虹室内合唱团｜作词、作曲：金承志</p>
+        <p>金承志以近乎印象派绘画的笔触，勾勒出一幅鲜活的夏日众生图。毕业旅行的少年、烈日下训练的棒球队、远方寄来的书信，与海岸的风光、山寺的钟声交织成趣。清透而悠远的器乐伴奏与层叠的合唱声部，将人间烟火与自然风物融于一曲，宛如一册被夏日晚风轻轻翻开的日记。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享对于人间风物与生命际遇的感悟。</p>
+        <p>夏天有着格外丰盈的生命质感。天地间草木葱茏，人世间亦有万千生息。有人满怀憧憬地奔赴远方，有人挥洒着属于少年时代的热烈，也有人悠然享受着光阴的流淌。不同的人生故事在同一片夏日光景中各自展开，构成了人间鲜活而动人的风情。</p>
+        <p>生活的美感也由此变得丰富。自然风物因人的际遇而有了独特的情感色彩，而人的感受又在四时风物的浸润中愈发细腻。同样的盛夏，于不同的人而言，有着各自的温度、声息与色彩。</p>
+        <p class="playlist-letter__quote">「雨后山寺的晚钟」，亦是这般令人心动的意象。世间有热闹的欢腾，也有静谧的诗意。人在感知万物的过程中，亦在感知自身生命的存在。</p>
+        <p>夏天的梦是什么颜色的呢？或许是少年意气的明艳，是人间相逢的温润，也是喧嚣渐息之后的一抹幽蓝。那些欢欣、悸动、闲适与偶然的怅惘，共同晕染出一段光阴独有的色彩。</p>
+        <p class="playlist-letter__closing">盛夏渐远，人们又各自奔赴新的光景。而那些曾经鲜活的生命际遇，仍在记忆深处泛着夏日的微光。</p>
+      </article>
+      <article id="letter-summer-and-autumn" hidden>
+        <h3>03 一个像夏天一个像秋天</h3>
+        <p class="playlist-letter__credits">原唱：范玮琪｜作词：姚若龙｜作曲：陈小霞</p>
+        <p>以四季喻友情，以冷暖写默契。姚若龙将朋友之间的相知、嬉闹与扶持融入亲切而生动的歌词之中，陈小霞温暖流畅的旋律与范玮琪自然舒展的演唱相得益彰。没有轰轰烈烈的情节，却有着足以温暖漫长岁月的情感浓度。</p>
+        <p>言语之外未曾道明的情绪，恰是友情中难能可贵的默契所在。而歌曲也以轻盈的口吻，道出了友情足以改变一个人生命轨迹的力量。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于友情的感悟。</p>
+        <p>人与人之间的投缘是一件颇为奇妙的事情。性格未必相似，阅历未必相仿，甚至对于世界的理解也各有不同，却能够在彼此迥异的生命底色之中寻得共鸣。差异有时反而赋予了友情更加丰富的色彩，使人得以借由另一双眼睛，领略世界原本未曾被自己察觉的一面。</p>
+        <p>友情亦有其独立而完整的情感价值。人生中许多关于亲密、信赖与依恋的体验，并非爱情所独有。朋友之间同样存在深厚的情感联结，有着足以跨越人生不同阶段的牵挂，也有着共同成长所带来的欣喜。</p>
+        <p>而相知的美妙，还在于人们能够在彼此面前保有真实而自在的模样。既可以分享得意与欢欣，也可以坦然袒露脆弱与失意；既有惺惺相惜的温情，也有直言不讳的坦诚。</p>
+        <p class="playlist-letter__closing">夏天有夏天的热烈，秋天有秋天的温柔。各自拥有属于自己的风景，又因一场恰逢其时的相遇，共同见证了更加绚烂的四季。</p>
+      </article>
+      <article id="letter-self" hidden>
+        <h3>04 我</h3>
+        <p class="playlist-letter__credits">原唱：蔡依林｜作词：小寒｜作曲：蔡健雅</p>
+        <p>褪去华服，散尽掌声，在舞台灯光照不见的地方，与镜中的自己坦诚相见。蔡健雅以细腻的旋律勾勒蔡依林鲜为人知的内心世界，小寒则以近乎自白的笔触，将光鲜背后的不安、迷惘与脆弱一一袒露。副歌中反复出现的叩问，既是对于自我价值的审视，也是对于理解与包容的深切渴望。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于自我认同与情感联结的思考。</p>
+        <p>人们自幼便生活于形形色色的评价体系之中，渐渐习惯以世俗的尺度丈量自身的价值。当优秀成为一种身份，当坚强成为一种习惯，那些不够完美的情绪与念头，似乎也渐渐失去了坦然存在的空间。</p>
+        <p>然而，生命中那些未曾被他人看见的感受、无法以成就衡量的喜悦，以及不被世俗所理解的追求，同样构成了一个人丰富而独特的精神世界。脆弱与坚韧、胆怯与勇敢、迷惘与坚定，本就是生命真实而完整的底色。</p>
+        <p>而在自我接纳之外，人亦有着被理解的渴望。人们固然欣喜于自身美好的一面得到欣赏，却也渴望有人能够越过那些令人艳羡的光环，感知光芒背后的疲惫与不安。袒露脆弱之所以需要勇气，正在于其中寄托着一份珍贵的信任，以及对情感不因自身的不完美而消减的期待。</p>
+        <p>深刻的情感联结，亦在于为彼此的真实性留有余地。欣赏一个人的光芒，也理解其黯淡的时刻；见证一个人的成长，也包容其偶尔的退却。</p>
+        <p class="playlist-letter__closing">能够坦然地成为自己是一种自由，而能够在另一个人面前坦然地成为自己，则是一种难得的幸福。</p>
+      </article>
+      <article id="letter-rainbow" hidden>
+        <h3>02 彩虹的微笑</h3>
+        <p class="playlist-letter__credits">原唱：王心凌｜作词：左克蕙｜作曲：Buddy Holly、Norman Petty</p>
+        <p>糖果般绵软的天空、俏皮的雨滴、弯成微笑的彩虹，左克蕙以天马行空的想象赋予世界明媚的色彩。王心凌甜美灵动的声线与轻快跳跃的旋律相得益彰，将爱情的甜蜜、梦想的烂漫与生活的欢愉融于一曲，洋溢着蓬勃而鲜活的生命力。</p>
+        <p class="playlist-letter__quote">「快乐不需要理由。」借由这首充满童趣的歌曲，梁宇发与好友刘鹏博分享关于快乐与童心的感悟。</p>
+        <p>快乐原本是一件多么简单而自由的事情。它无须依附于人生的成就，也无须经由理性的权衡获得存在的许可。人们可以拥有宏大的理想，也可以拥有一些漫无目的的欢喜；可以认真地思考人生，也可以兴致勃勃地幻想世界。</p>
+        <p>童心亦是一种浪漫的生命力。它并不随着年龄的增长而失去意义，反而在愈发复杂的世界里显得格外珍贵。成熟与天真本就可以共存，阅历赋予人理解世界的深度，而童心赋予人想象世界的自由。纵使已经知晓世间的阴晴冷暖，依然能够对生活怀有烂漫的期待。</p>
+        <p>人生也并非时时都要追寻深刻的意义。偶尔的无厘头、毫无缘由的欢欣、异想天开的念头，都是生命可爱的一面。快乐本身便是一种美好，无须再为它寻找更加郑重的意义。</p>
+        <p>世界有阴晴，也有斑斓；人生有深沉，也有轻盈。成长何尝不可以是一场保留着童话色彩的漫游？</p>
+        <p class="playlist-letter__closing">岁月尽管向前，童心自有花期。</p>
+      </article>
+      <article id="letter-love-song" hidden>
+        <h3>05 情歌</h3>
+        <p class="playlist-letter__credits">原唱：梁静茹｜作词：陈没｜作曲：伍冠谚</p>
+        <p>时光凝结成琥珀，青春定格于胶卷。陈没以极具画面感的笔触，将一段爱恋写成一部泛着微光的旧日默片。梁静茹温柔而深情的演唱，在往昔的甜蜜与离别的怅惘之间辗转，诉说着那些历经岁月仍令人动容的爱情往事。</p>
+        <p class="playlist-letter__quote">「可是那然后呢？」从初识爱意时的雀跃到曲终人散后的茫然，一句轻轻的追问，藏着多少未曾实现的憧憬与无从续写的故事。</p>
+        <p>借由这首歌曲，梁宇发与好友刘鹏博分享关于爱情的感悟。</p>
+        <p>爱情之所以令人眷恋，在于它曾赋予生命一种无可比拟的绚烂。当两颗原本独立的心因爱意而产生共鸣，寻常的光阴亦有了浪漫的意味。世间竟有另一个人的存在，足以牵动自己的悲欢；而自己满腔的赤诚与温柔，也曾得到如此真切的回应。</p>
+        <p>彼时对于未来的憧憬亦是爱情动人的一部分。人们怀着近乎天真的笃定，将眼前之人写入尚未展开的人生篇章。那些关于长久相伴的想象，纵然未能一一兑现，也曾是心中无比美丽的风景。</p>
+        <p>然而命运未必能够承载如此丰盈的爱意。人生有太多无法预料的变数，有些故事甚至在最令人眷恋的时刻戛然而止。多少情深意切，终究未能抵达曾经共同描绘的远方。</p>
+        <p>回忆之所以令人动容，或许正是因为人们深知，那些光阴已无法重来。曾经如此热烈地爱过，如此纯粹地相信过，又如此不舍地目送一段岁月远去。</p>
+        <p class="playlist-letter__closing">情歌可以反复唱起，而那一年的心动与盛夏，却只有一次。</p>
+      </article>
+    </div>
+  </dialog>
+</body>
+</html>
